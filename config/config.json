@@ -3,6 +3,7 @@
         "5448e53e4bdc2d60728b4567": {
             "6x8": { "OldHorizontal": 6, "OldVertical": 8, "NewHorizontal": 6, "NewVertical": 11 },
             "6x7": { "OldHorizontal": 6, "OldVertical": 7, "NewHorizontal": 6, "NewVertical": 10 },
+            "5x8": { "OldHorizontal": 5, "OldVertical": 8, "NewHorizontal": 5, "NewVertical": 11 },
             "5x7": { "OldHorizontal": 5, "OldVertical": 7, "NewHorizontal": 5, "NewVertical": 10 },
             "5x6": { "OldHorizontal": 5, "OldVertical": 6, "NewHorizontal": 5, "NewVertical": 8 },
             "3x8": { "OldHorizontal": 3, "OldVertical": 8, "NewHorizontal": 4, "NewVertical": 9 },
